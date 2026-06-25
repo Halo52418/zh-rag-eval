@@ -1,0 +1,30 @@
+{"id": "q01", "question": "中华人民共和国的首都是哪里？", "answer": "北京", "gold_doc_ids": ["doc_beijing"]}
+{"id": "q02", "question": "世界上海拔最高的山峰是哪一座？", "answer": "珠穆朗玛峰", "gold_doc_ids": ["doc_everest"]}
+{"id": "q03", "question": "Python 编程语言是由谁发布的？", "answer": "吉多·范罗苏姆", "gold_doc_ids": ["doc_python"]}
+{"id": "q04", "question": "大熊猫主要以什么为食物？", "answer": "竹子", "gold_doc_ids": ["doc_panda"]}
+{"id": "q05", "question": "Transformer 架构的核心是什么？", "answer": "自注意力机制", "gold_doc_ids": ["doc_transformer"]}
+{"id": "q06", "question": "造纸术相传是由谁改进的？", "answer": "蔡伦", "gold_doc_ids": ["doc_paper"]}
+{"id": "q07", "question": "圆周率大约等于多少？", "answer": "三点一四一五九", "gold_doc_ids": ["doc_pi"]}
+{"id": "q08", "question": "DNA 分子呈什么样的结构？", "answer": "双螺旋", "gold_doc_ids": ["doc_dna"]}
+{"id": "q09", "question": "HTTP 协议默认使用哪个端口？", "answer": "80", "gold_doc_ids": ["doc_http"]}
+{"id": "q10", "question": "水的化学式是什么？", "answer": "H₂O", "gold_doc_ids": ["doc_water"]}
+{"id": "q11", "question": "中国第一长河是哪一条河流？", "answer": "长江", "gold_doc_ids": ["doc_yangtze"]}
+{"id": "q12", "question": "哪一条河流被称为中华民族的母亲河？", "answer": "黄河", "gold_doc_ids": ["doc_yellow"]}
+{"id": "q13", "question": "活字印刷术相传是由谁发明的？", "answer": "毕昇", "gold_doc_ids": ["doc_printing"]}
+{"id": "q14", "question": "指南针是利用什么来指示方向的？", "answer": "磁针", "gold_doc_ids": ["doc_compass"]}
+{"id": "q15", "question": "世界第二高峰是哪一座山峰？", "answer": "乔戈里峰", "gold_doc_ids": ["doc_k2"]}
+{"id": "q16", "question": "Java 编程语言是在哪一年正式发布的？", "answer": "一九九五年", "gold_doc_ids": ["doc_java"]}
+{"id": "q17", "question": "声音在常温空气中的传播速度大约是多少？", "answer": "每秒三百四十米", "gold_doc_ids": ["doc_sound"]}
+{"id": "q18", "question": "二氧化碳的化学式是什么？", "answer": "CO₂", "gold_doc_ids": ["doc_co2"]}
+{"id": "q19", "question": "太阳系中的第四颗行星是哪一颗？", "answer": "火星", "gold_doc_ids": ["doc_mars"]}
+{"id": "q20", "question": "月球与地球之间的平均距离大约是多少？", "answer": "三十八万千米", "gold_doc_ids": ["doc_moon"]}
+{"id": "q21", "question": "秦始皇陵的陪葬坑中最著名的是什么？", "answer": "兵马俑", "gold_doc_ids": ["doc_terracotta"]}
+{"id": "q22", "question": "故宫又被称为什么？", "answer": "紫禁城", "gold_doc_ids": ["doc_forbidden"]}
+{"id": "q23", "question": "BERT 预训练语言模型是由哪一家公司提出的？", "answer": "谷歌", "gold_doc_ids": ["doc_bert"]}
+{"id": "q24", "question": "检索增强生成是一种什么样的方法？", "answer": "结合信息检索与文本生成", "gold_doc_ids": ["doc_rag"]}
+{"id": "q25", "question": "地球绕太阳公转一周大约需要多少天？", "answer": "三百六十五天", "gold_doc_ids": ["doc_sun"]}
+{"id": "q26", "question": "氧气大约占空气体积的百分之多少？", "answer": "百分之二十一", "gold_doc_ids": ["doc_oxygen"]}
+{"id": "q27", "question": "C 语言是由哪一位科学家开发的？", "answer": "丹尼斯·里奇", "gold_doc_ids": ["doc_c"]}
+{"id": "q28", "question": "HTTPS 协议默认使用哪个端口？", "answer": "443", "gold_doc_ids": ["doc_https"]}
+{"id": "q29", "question": "地球表面的重力加速度大约是多少？", "answer": "九点八米每平方秒", "gold_doc_ids": ["doc_gravity"]}
+{"id": "q30", "question": "Transformer 架构是在哪一年提出的？", "answer": "二零一七年", "gold_doc_ids": ["doc_transformer"]}

@@ -1,0 +1,4 @@
+timestamp,tag,chunk_size,chunk_overlap,tokenizer,bm25_k1,bm25_b,top_k,rerank,answerer,n_questions,recall@1,recall@3,recall@5,mrr,answer_hit,faithfulness_proxy,latency_mean_ms,latency_p50_ms,latency_p95_ms,cost_per_query_usd
+2026-06-25T16:09:30Z,accessible,200,40,bigram,1.5,0.75,5,none,extractive,30.0,0.8667,1.0,1.0,0.9333,0.9,1.0,0.18,0.17,0.24,0.0
+2026-06-25T16:09:30Z,rerank-overlap,200,40,bigram,1.5,0.75,5,overlap,extractive,30.0,0.9,1.0,1.0,0.95,0.9,1.0,0.21,0.22,0.25,0.0
+2026-06-25T16:09:30Z,topk1-context,200,40,bigram,1.5,0.75,1,none,extractive,30.0,0.8667,0.8667,0.8667,0.8667,0.8667,1.0,0.1,0.1,0.13,0.0

@@ -1,0 +1,16 @@
+# Normalize line endings: store LF in the repo, check out OS-native in the work tree.
+* text=auto
+
+# Keep LF for these regardless of platform.
+*.sh   text eol=lf
+*.py   text
+*.md   text
+*.yml  text
+*.toml text
+*.jsonl text
+
+# Treat these as binary (no line-ending munging).
+*.gif binary
+*.png binary
+*.jpg binary
+*.ico binary
